@@ -16,3 +16,6 @@ Names and submissions are stored in localStorage on the designated browser profi
 
 ## Verification
 Eight corrected arithmetic examples checked, including $39.99, $40.00 and $40.01. Live Apps Script browser storage, migration and printing require station testing.
+
+## v3.0 hourly pools
+Enter actual hours for each employee. Support and Leads have zero outgoing tip-outs; personal tips (if any) are retained separately. Each role pool is allocated across its own recipients by total hours, using largest remainder whole-dollar allocation; ties by alphabetical employee name. Old cents or pools without eligible recipients remain unallocated. Finalize only after all daily contributors and recipient hours are entered. Previous records retain original payouts; missing hours display Not recorded. Recipient duplicate entries for the same day and role are blocked. Browser and printing remain to be tested in Apps Script.
