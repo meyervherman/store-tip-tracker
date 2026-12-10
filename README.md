@@ -19,3 +19,6 @@ Eight corrected arithmetic examples checked, including $39.99, $40.00 and $40.01
 
 ## v3.0 hourly pools
 Enter actual hours for each employee. Support and Leads have zero outgoing tip-outs; personal tips (if any) are retained separately. Each role pool is allocated across its own recipients by total hours, using largest remainder whole-dollar allocation; ties by alphabetical employee name. Old cents or pools without eligible recipients remain unallocated. Finalize only after all daily contributors and recipient hours are entered. Previous records retain original payouts; missing hours display Not recorded. Recipient duplicate entries for the same day and role are blocked. Browser and printing remain to be tested in Apps Script.
+
+## v3.1 manager mock test (supersedes earlier rates)
+Curbside contributes 15% Lead and 20% Support. Support contributes 15% Lead and 10% Support from original personal gross tips only. Leads contribute zero. Received pool shares are not tipped out again. Intake and Budtender unchanged. All outgoing payouts floor to dollars. This build uses separate mock-only local storage and marks reports not for payment. Prior live records remain untouched. Three managers should approve mock payout and eligibility rules before a live release. Seven calculation cases checked; live browser and print testing pending.
